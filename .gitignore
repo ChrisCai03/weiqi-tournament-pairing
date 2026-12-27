@@ -1,0 +1,13 @@
+# Local configuration
+.env
+.env.*
+!.env.example
+
+# Personal editor settings
+.vscode/
+*.code-workspace
+
+# Operating system files
+.DS_Store
+Thumbs.db
+Desktop.ini
